@@ -5,7 +5,7 @@ year: 2026
 client: Collaya
 role: Founder, Head of Product & Design
 sector: [Music Tech, AI, Creative Tech]
-discipline: [Product Design, Product Strategy / Leadership, Product Management, Full-stack Product]
+discipline: [Product Design, Design Research, Product Strategy / Leadership, Product Management, Full-stack Product]
 platform: ["macOS (AU/VST3 plugins and desktop app)", Web]
 timeframe: 2024 to present
 view: https://collaya.com
@@ -17,13 +17,13 @@ cover: ./media/collaya/cover.jpg
 
 ## Overview
 
-Collaya is an artist-first music-tech platform and audio plugin. It works from what a musician brings it, a written idea or their own audio and MIDI, and it generates MIDI ideas and written suggestions, never finished audio. The line is deliberate. The point is to get a songwriter past a block, or hand a musician a start, not to do the part that makes the song theirs. Collaya acts as a virtual co-producer, designed around songwriters' real concerns about AI: their work stays theirs and is never used for training. That was a deliberate stance, taken when most of the industry was moving the other way.
+Collaya is an artist-first music-tech platform and audio plugin. It works from what a musician brings it, a written idea or their own audio and MIDI, and it generates MIDI ideas and written suggestions, never finished audio. The line is deliberate. The point is to get a songwriter past a block, or hand a musician a start, not to do the part that makes the song theirs. Beyond MIDI, it answers questions on music theory, sound design, and mixing, and recommends plugins and sounds from the musician's own setup. Collaya acts as a virtual co-producer, designed around songwriters' real concerns about AI: their work stays theirs and is never used for training. That was a deliberate stance, taken when most of the industry was moving the other way.
 
 ![Collaya running within the DAW](./media/collaya/collaya-listener-indaw-tab.jpg "Collaya in the session, already knowing the song.")
 
 {/* VERIFY: this file is named "listener-indaw-tab". Confirm it shows what the caption says. */}
 
-I founded the company, set the direction, hired and ran the team that built the first version, and designed and built the plugin, the marketing site, and the connective tissue in between.
+I founded the company, set the direction, hired and led a team of 6 that built the first version, and designed and built the plugin, the marketing site, and the connective tissue in between. I also ran discovery with working musicians and owned the roadmap, requirements, and KPIs.
 
 Collaya started as a web app. I designed the product and wrote parts of the front end myself. The most consequential decision I made was to stop building the web version and start again from the ground up as a plugin and native macOS app. Seven months after the plugin's first commit, it launched publicly.
 
@@ -149,11 +149,11 @@ The Listener holds the same line. Its hearing is computed on the Mac, and only t
 
 All of this happens inside someone else's app.
 
-It loads inside Logic, Ableton, Bitwig and most other Mac DAWs, hosts I don't control, can't patch, and can't ask to behave differently. On the other side is a professional in flow, carrying a decade of muscle memory and no interest whatsoever in learning my software. Their tolerance for friction isn't low. It's zero.
+It loads inside Logic, Ableton, Bitwig, and most other Mac DAWs, hosts I don't control, can't patch, and can't ask to behave differently. On the other side is a professional in flow, carrying a decade of muscle memory and no interest whatsoever in learning my software. Their tolerance for friction isn't low. It's zero.
 
 An unexpected system dialog. A keystroke that stops doing what it has always done. A chord diagram that's subtly wrong. None of those read as a rough edge. They read as *this thing is broken*, and the session never gets interrupted for it again.
 
-This is the tax every plugin developer pays, and the bar is set by companies who have been paying it for twenty years. Collaya loads into the same rack as tools from FabFilter, Native Instruments and u-he, and nobody grades a newcomer on a curve.
+This is the tax every plugin developer pays, and the bar is set by companies who have been paying it for twenty years. Collaya loads into the same rack as tools from FabFilter, Native Instruments, and u-he, and nobody grades a newcomer on a curve.
 
 **The spacebar.** Producers hit space to play the track they're working on. It's the key their hand rests on, and Collaya's embedded interface was swallowing it: a guest breaking the most basic house rule. Now the DAW gets the spacebar by default, and Collaya keeps it only while a musician is typing in chat. Musicians who would rather use space to audition sounds in Collaya can turn that off, and the arrow keys work the same way. Getting there took native first-responder handling, because the standard keystroke hook isn't even called for a bare space in Logic or Ableton. Tab can't be forwarded at all, since macOS hands it to the focused window, so I left that limit in place rather than ship a fix that half worked.
 
@@ -173,7 +173,7 @@ Early users heard something else in the name. They put it on a guitar track and 
 
 ![Collaya Compositional Listener Plugin](./media/collaya/collaya-listener-plugin.png "The Listener hears key, chords, notes, tone, and rhythm on the Mac, then tells the co-producer.")
 
-The gap between what we built and what people assumed was a better brief than the one we wrote ourselves. So we rebuilt its hearing around composition: key, chords, single notes, tone, and rhythm, all worked out on the Mac without sending audio anywhere, and fed into Collaya's chat so the co-producer arrives already knowing what's in the song. It reached our Catalyst tier in June and every plan in September.
+The gap between what we built and what people assumed was a better brief than the one we wrote ourselves. So we rebuilt its hearing around composition: key, chords, single notes, tone, and rhythm, all worked out on the Mac without sending audio anywhere, and fed into Collaya's chat so the co-producer arrives already knowing what's in the song. It can also transcribe a part to MIDI. It reached our Catalyst tier in June and every plan in September.
 
 Being right turned out to be only half of it. The chord reader won't name a chord until three notes are sounding, which is correct, but a bassline or a held melody note left the center of the display blank, and the feature read as broken. So the Listener learned to name single notes too. A sustained pad flipped to "Percussive" as its notes faded, so the label now holds steady through the fade. Underneath, chord accuracy went from 65% to 99% across a test sweep of chord types and voicings.
 
@@ -185,7 +185,7 @@ Being right turned out to be only half of it. The chord reader won't name a chor
 
 Collaya renders in four places that share almost no code: a React interface inside a plugin window, a Swift app, a second plugin, and the marketing site. Nothing about that arrangement keeps them looking like one product. Our design system does.
 
-Ours is a working system, not a showpiece. A Figma library and a component layer in code cover color, type, spacing and the handful of components the product actually leans on: the clip card, the chat message, the guitar-tab card, the modal views, the panel header, and the controls a musician touches while a clip is playing. Our brand typeface, Outfit, runs through every surface. The palette carries from collaya.com into the plugin and the Listener, so the thing that loads in a DAW is recognizably the thing that was bought on the site.
+Ours is a working system, not a showpiece. A Figma library and a component layer in code cover color, type, spacing, and the handful of components the product actually leans on: the clip card, the chat message, the guitar-tab card, the modal views, the panel header, and the controls a musician touches while a clip is playing. Our brand typeface, Outfit, runs through every surface. The palette carries from collaya.com into the plugin and the Listener, so the thing that loads in a DAW is recognizably the thing that was bought on the site.
 
 What makes it a system rather than a style guide is the behavior inside the components. A clip card knows Drag stays disabled until the save lands. The guitar-tab card folds its actions into a responsive menu when the window gets narrow. Panels collapse and rebalance instead of clipping. Musicians can scale the type up or down and reset the layout in one click. I don't control the size of the window my interface appears in, so every component has to survive being handed less room than it wants.
 
@@ -199,7 +199,7 @@ Working across all four codebases at once is only possible with heavy AI leverag
 
 Collaya launched publicly in May 2026 with paying users: two AU/VST3 plugins that run in most Mac DAWs, the Collaya Connect companion app, and the cloud platform behind them. Version 1.5 in September brought the Listener's full hearing to every plan.
 
-Growth has been slow, and I'd rather say that plainly than dress up a number. Musicians are conservative about what they let into a session, and whatever trust this product earns has to be earned inside their environment, on their terms.
+Growth has been slow, and I'd rather say that plainly than dress up a number. Subscriber revenue now covers most of its operating costs. Musicians are conservative about what they let into a session, and whatever trust this product earns has to be earned inside their environment, on their terms.
 
 What travels is knowing where a model can be trusted and where it can't, and designing for the difference.
 

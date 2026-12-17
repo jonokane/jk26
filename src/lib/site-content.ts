@@ -88,11 +88,11 @@ export const siteContent = {
     principles: [
       {
         title: "Teams that bond.",
-        body: "I build teams that genuinely like working together, with a respectful space for regular critique, product reviews and testing. I keep them insulated from turbulence so they can do their best work.",
+        body: "I build teams that genuinely like working together, with a respectful space for regular critique, product reviews, and testing. I keep them insulated from turbulence so they can do their best work.",
       },
       {
         title: "Hiring well.",
-        body: "I've interviewed and hired designers at Meta, Amazon and 8tracks, and partnered with hiring teams to assess talent.",
+        body: "I've interviewed and hired designers at Meta, Amazon, and 8tracks, and partnered with hiring teams to assess talent.",
       },
       {
         title: "Mentorship, both ways.",
@@ -217,7 +217,7 @@ export const siteContent = {
   },
   /** Outbound links used by the About CTAs (spec §7) and contact fallback. */
   links: {
-    email: "contact@jonokane.com",
+    email: "work@jonokane.com",
     linkedin: "https://linkedin.com/in/jonokane",
     github: "https://github.com/jonokane",
     collaya: "https://collaya.com",
@@ -231,7 +231,7 @@ export const siteContent = {
    *  there, which Jono keeps matched to his local filename, so the command
    *  swaps it on the copy the site ships. */
   resumePdf: {
-    title: "Jono Kane Résumé",
+    title: "Jono Kane - Product Design Leader & Strategist - Résumé",
     author: "Jono Kane",
   },
 } as const;

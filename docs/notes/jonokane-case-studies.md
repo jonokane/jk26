@@ -132,7 +132,7 @@ TBD
 **Sector:** Automotive Tech, IoT
 **Discipline:** Product Design, Product Strategy / Leadership
 **Platform:** iOS, Android, Vehicle
-**Role:** Design Lead (one of two), in-car delivery
+**Role:** Senior UX Designer / Design Lead (one of two), led in-car delivery
 **Timeframe:** Launched Spring 2018
 **Duration:** 2+ years
 **View the work:** amazon.com/key
@@ -223,7 +223,7 @@ TBD
 **Sector:** Music Tech, Creative Tech
 **Discipline:** Full-stack Product (design + code)
 **Platform:** Web, Desktop, Mobile
-**Role:** Design and front-end (end-to-end)
+**Role:** Product Design Lead (design and front end)
 **Timeframe:** Launched Spring 2015
 **Duration:** TBD
 **View the work:** fluence.io

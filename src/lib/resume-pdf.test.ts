@@ -107,6 +107,8 @@ describe("the published résumé", () => {
     const file = path.join(process.cwd(), "public", siteContent.links.resume);
     const doc = await PDFDocument.load(await readFile(file), { updateMetadata: false });
     expect(doc.getTitle()).toBe(siteContent.resumePdf.title);
-    expect(await readXmp(await readFile(file))).toContain(siteContent.resumePdf.title);
+    /* XMP is XML, so an "&" in the title is stored as "&amp;" (stampResumePdf escapes it the same way). */
+    const xmlTitle = siteContent.resumePdf.title.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    expect(await readXmp(await readFile(file))).toContain(xmlTitle);
   });
 });
